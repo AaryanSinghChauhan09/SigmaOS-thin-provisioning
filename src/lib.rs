@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-thin-provisioning: thin provisioning component model.
 //!
 //! Real implementation: provisionings, events, validation, deterministic storage.
