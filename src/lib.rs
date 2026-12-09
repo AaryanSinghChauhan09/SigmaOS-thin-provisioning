@@ -1,5 +1,11 @@
 //! thin-provisioning — backend-dispatch library.
+//!
+//! Plus a dm-thin model: thin pool config (block/chunk geometry,
+//! metadata bounds), 24-bit thin-id volumes with sparse virtual→
+//! physical chunk maps, allocate/discard/remap/delete semantics.
 #![forbid(unsafe_code)]
+
+pub mod thin;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
