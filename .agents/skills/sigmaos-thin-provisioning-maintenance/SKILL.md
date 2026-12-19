@@ -1,6 +1,6 @@
 ---
 name: sigmaos-thin-provisioning-maintenance
-description: Maintain SigmaOS-thin-provisioning (system): Thin Provisioning
+description: "Maintain SigmaOS-thin-provisioning (system): Thin Provisioning"
 ---
 
 # SigmaOS-thin-provisioning Maintenance & Parity Skill
