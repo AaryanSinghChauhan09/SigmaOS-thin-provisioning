@@ -1,47 +1,32 @@
 # SigmaOS-thin-provisioning Component Wiki
 
-## Overview
-SigmaOS-thin-provisioning provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+Thin Provisioning
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-thin-provisioning Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-thin-provisioning Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-thin-provisioning Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-thin-provisioning APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-thin-provisioning extensions**: Use composition patterns for extensions
+## Component contract
 
-## Architecture
-SigmaOS-thin-provisioning follows a SigmaOS-thin-provisioning pattern:
-- **SigmaOS-thin-provisioning Core**: Provides SigmaOS-thin-provisioning support, SigmaOS-thin-provisioning management, and SigmaOS-thin-provisioning tracking
-- **Management**: Supports SigmaOS-thin-provisioning management, SigmaOS-thin-provisioning configuration, and SigmaOS-thin-provisioning lifecycle
-- **Tracking**: Supports SigmaOS-thin-provisioning status, SigmaOS-thin-provisioning tracking, and SigmaOS-thin-provisioning lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-thin-provisioning configurations or unsupported SigmaOS-thin-provisioning types
+- **Provides:** component
+- **Maturity:** Implemented
+- **Language:** rust
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-thin-provisioning by given configuration
-- Register a SigmaOS-thin-provisioning by given name
-- Get SigmaOS-thin-provisioning status and SigmaOS-thin-provisioning availability
-- Track SigmaOS-thin-provisioning management and SigmaOS-thin-provisioning tracking
-- Error types for SigmaOS-thin-provisioning failure scenarios or unsupported SigmaOS-thin-provisioning types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-thin-provisioning configuration
-2. **Act**: Execute the code under test (SigmaOS-thin-provisioning init, SigmaOS-thin-provisioning management)
-3. **Assert**: Verify the expected SigmaOS-thin-provisioning results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-thin-provisioning initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-thin-provisioning failure scenarios
-- Unit tests provided for SigmaOS-thin-provisioning management and configuration
-- Integration tests for full SigmaOS-thin-provisioning system with actual SigmaOS-thin-provisioning integration
+## Development & verification
 
-## TODO
-- Add support for additional SigmaOS-thin-provisioning types
-- Expand SigmaOS-thin-provisioning capabilities (SigmaOS-thin-provisioning features, SigmaOS-thin-provisioning configurations, SigmaOS-thin-provisioning tracking)
-- Add lifecycle features (SigmaOS-thin-provisioning tracking, SigmaOS-thin-provisioning lifecycle, SigmaOS-thin-provisioning propagation)
-- Create integration tests with actual SigmaOS-thin-provisioning systems and SigmaOS-thin-provisioning integration
-- Implement SigmaOS-thin-provisioning persistence and SigmaOS-thin-provisioning state management
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-thin-provisioning-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
+
+## See Also
+
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
