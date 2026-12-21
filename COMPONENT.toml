@@ -7,7 +7,7 @@ description = "Thin Provisioning"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-thin-provisioning"]
 depends_on = []
 
 [maturity]
