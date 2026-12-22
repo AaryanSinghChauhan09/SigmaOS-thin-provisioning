@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-thin-provisioning
 - **Description:** Thin provisioning — backend-dispatch library for SigmaOS storage components
-- **Implementation:** Rust — 4 source file(s), ~511 LOC + 1 shell script(s), ~77 LOC
+- **Implementation:** Rust — 4 source file(s), ~511 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: sync component description across manifest and doc surfaces (2026-12-22)
+- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
