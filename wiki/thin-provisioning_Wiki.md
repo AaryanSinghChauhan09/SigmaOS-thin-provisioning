@@ -4,7 +4,7 @@ Thin Provisioning
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-thin-provisioning`
 - **Maturity:** Implemented
 - **Language:** rust
 
