@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-thin-provisioning
-- **Description:** Thin Provisioning
+- **Description:** Thin provisioning — backend-dispatch library for SigmaOS storage components
 - **Implementation:** Rust — 4 source file(s), ~511 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3

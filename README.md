@@ -1,6 +1,6 @@
 # SigmaOS-thin-provisioning
 
-- **Description:** Thin Provisioning
+- **Description:** Thin provisioning — backend-dispatch library for SigmaOS storage components
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~501 non-empty LOC
 - **Tests:** `tests/` present

@@ -1,10 +1,10 @@
 # SigmaOS-thin-provisioning
 
-Thin Provisioning
+Thin provisioning — backend-dispatch library for SigmaOS storage components
 
 ## Overview
 
-`SigmaOS-thin-provisioning` — Thin Provisioning. It follows the fleet-wide
+`SigmaOS-thin-provisioning` — Thin provisioning — backend-dispatch library for SigmaOS storage components. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

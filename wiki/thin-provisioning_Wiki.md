@@ -1,6 +1,6 @@
 # SigmaOS-thin-provisioning Component Wiki
 
-Thin Provisioning
+Thin provisioning — backend-dispatch library for SigmaOS storage components
 
 ## Component contract
 

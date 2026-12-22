@@ -3,7 +3,7 @@ name = "SigmaOS-thin-provisioning"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Thin Provisioning"
+description = "Thin provisioning — backend-dispatch library for SigmaOS storage components"
 upstream = []
 
 [contract]

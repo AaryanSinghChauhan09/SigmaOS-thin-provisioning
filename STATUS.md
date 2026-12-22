@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Thin Provisioning
+- **Description:** Thin provisioning — backend-dispatch library for SigmaOS storage components
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-thin-provisioning` · Version `0.1.0` · Kind `filesystem` · Category `Filesystem`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
